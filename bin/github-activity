@@ -1,0 +1,19 @@
+#!/usr/bin/env php
+<?php
+
+
+require __DIR__ . '/../vendor/autoload.php';
+
+if ($argc !== 2) {
+    echo "Usage: github-activity <username>\n";
+    exit(1);
+}
+
+$username = $argv[1];
+
+// Example logic: Fetch GitHub user activity (placeholder)
+echo "Fetching GitHub activity for user: $username\n";
+
+// Add your logic to fetch and display the user's GitHub activity here.
+$service = new \App\Services\GithubService();
+$activity = $service->fetchUserActivity($username);

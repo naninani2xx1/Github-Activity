@@ -1,0 +1,17 @@
+{
+    "name": "nguyenhoaichuong/github-user-activity",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "naninani2xx1",
+            "email": "nhchuong2001@gmail.com"
+        }
+    ],
+    "require": {}
+}
